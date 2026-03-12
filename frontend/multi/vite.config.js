@@ -5,7 +5,9 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
   ],
+  base: '/multi--vender',
    server: {
+
     port: 3000,
     proxy: {
       '/api': {
